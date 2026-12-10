@@ -1,0 +1,13 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+
+# Сборки и документы не храним в репозитории (APK содержит ключ API)
+*.apk
+*.docx
+*.pdf
